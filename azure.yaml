@@ -1,0 +1,8 @@
+name: fastapi-container-app
+services:
+  api:
+    project: ./src
+    language: python
+    host: containerapp
+    docker:
+      path: ../Dockerfile
